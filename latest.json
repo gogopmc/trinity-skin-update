@@ -1,8 +1,8 @@
 {
- "version": "v18.6",
- "file": "TrinitySkin_v18.6_update.zip",
- "sha256": "e1c829483b4a7c852b567163357583e8f4f395e51aa242d2dd2c5fa7ca04be0d",
- "size": 4117954,
- "notes": "업데이트 직후 태블릿 연결 서버 시작 실패 문제 수정",
- "uploaded": "2026-12-25 20:31"
+ "version": "v18.7",
+ "file": "TrinitySkin_v18.7_update.zip",
+ "sha256": "358e82c8d904c7578720e3250d4382bd3af5a4d5366ea68eaece40ad3ea71387",
+ "size": 4121635,
+ "notes": "수분 측정 오류·태블릿 멈춤 개선 · 엔진 기록 자동 올리기",
+ "uploaded": "2026-12-28 12:26"
 }
