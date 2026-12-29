@@ -1,8 +1,8 @@
 {
- "version": "v18.7",
- "file": "TrinitySkin_v18.7_update.zip",
- "sha256": "358e82c8d904c7578720e3250d4382bd3af5a4d5366ea68eaece40ad3ea71387",
- "size": 4121635,
- "notes": "수분 측정 오류·태블릿 멈춤 개선 · 엔진 기록 자동 올리기",
- "uploaded": "2026-12-28 12:26"
+ "version": "v18.8",
+ "file": "TrinitySkin_v18.8_update.zip",
+ "sha256": "a62aa928d9a5d8ef1d6760c7c36ff4f8f822c6fc77383198d34f5284c0ae6722",
+ "size": 4153415,
+ "notes": "기기 자동 연결 · 수분값 0 다시 안내 · 국장님 전용 리포트",
+ "uploaded": "2026-12-29 21:01"
 }
