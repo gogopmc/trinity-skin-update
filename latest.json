@@ -1,8 +1,8 @@
 {
- "version": "v19.0",
- "file": "TrinitySkin_v19.0_update.zip",
- "sha256": "426698a943fbbee488099a8604c4fd3997347ad83ca9c1b9556ce8da82d1af65",
- "size": 4177899,
- "notes": "피부 점수 계산 새로 만들기 · 피부 나이 새 방식 · 기록 올리기 보완",
- "uploaded": "2026-12-30 17:14"
+ "version": "v19.1",
+ "file": "TrinitySkin_v19.1_update.zip",
+ "sha256": "92d1827bf1c61ffc69067970b04ab567a878a5b96c40eda78b8fb102ccd8c79c",
+ "size": 4178581,
+ "notes": "화장 여부를 촬영 전에 선택 · 붉은기 점수에 반영",
+ "uploaded": "2026-12-30 17:30"
 }
