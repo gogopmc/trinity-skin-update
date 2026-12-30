@@ -1,8 +1,8 @@
 {
- "version": "v19.3",
- "file": "TrinitySkin_v19.3_update.zip",
- "sha256": "2e24dd9230953fc39a263160ff85364528a761a56953d5fa1e2c2b5d599bf9e2",
- "size": 4161642,
- "notes": "잡티·주름 위치 정확도 개선 · 결과지 아래 문구 잘림 수정",
- "uploaded": "2026-12-30 19:33"
+ "version": "v19.4",
+ "file": "TrinitySkin_v19.4_update.zip",
+ "sha256": "8e0f88fb9b0a1851e08590d367aa3f4913ade430ac9a3313fc76b3ceecb3712b",
+ "size": 4162724,
+ "notes": "주름·색소·붉은기 계산 다듬기",
+ "uploaded": "2026-12-30 20:32"
 }
