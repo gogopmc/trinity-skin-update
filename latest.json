@@ -1,8 +1,8 @@
 {
- "version": "v19.2",
- "file": "TrinitySkin_v19.2_update.zip",
- "sha256": "6c7d39c1b42b7a0d39cd9205f93788e074b7cd6bf81b1a91d2dbaaec6f67efc9",
- "size": 4160679,
- "notes": "자동 업데이트 실패 수정 · 새 피부 점수 · 기기 자동 연결 · 화장 여부 선택",
- "uploaded": "2026-12-30 18:07"
+ "version": "v19.3",
+ "file": "TrinitySkin_v19.3_update.zip",
+ "sha256": "2e24dd9230953fc39a263160ff85364528a761a56953d5fa1e2c2b5d599bf9e2",
+ "size": 4161642,
+ "notes": "잡티·주름 위치 정확도 개선 · 결과지 아래 문구 잘림 수정",
+ "uploaded": "2026-12-30 19:33"
 }
