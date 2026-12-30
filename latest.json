@@ -1,8 +1,8 @@
 {
- "version": "v19.4",
- "file": "TrinitySkin_v19.4_update.zip",
- "sha256": "8e0f88fb9b0a1851e08590d367aa3f4913ade430ac9a3313fc76b3ceecb3712b",
- "size": 4162724,
- "notes": "주름·색소·붉은기 계산 다듬기",
- "uploaded": "2026-12-30 20:32"
+ "version": "v19.5",
+ "file": "TrinitySkin_v19.5_update.zip",
+ "sha256": "b6f36af8e0d51b98a460ec815cdade476d09ed28553fa037f2dc91ce8ef76eca",
+ "size": 4164905,
+ "notes": "수염자국 덜 짚기·붉은기 표시·얼굴 전체 사진",
+ "uploaded": "2026-12-30 22:29"
 }
