@@ -1,8 +1,8 @@
 {
- "version": "v19.5",
- "file": "TrinitySkin_v19.5_update.zip",
- "sha256": "b6f36af8e0d51b98a460ec815cdade476d09ed28553fa037f2dc91ce8ef76eca",
- "size": 4164905,
- "notes": "수염자국 덜 짚기·붉은기 표시·얼굴 전체 사진",
- "uploaded": "2026-12-30 22:29"
+ "version": "v19.6",
+ "file": "TrinitySkin_v19.6_update.zip",
+ "sha256": "53b514c2af8a56cec127836eb3bf6aa25aaa4ef41bfb5b607515b6a5431d13c8",
+ "size": 4165729,
+ "notes": "점수 기준 상향 (평균 82점)",
+ "uploaded": "2026-12-31 18:23"
 }
