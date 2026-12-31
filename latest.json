@@ -1,8 +1,8 @@
 {
- "version": "v19.6",
- "file": "TrinitySkin_v19.6_update.zip",
- "sha256": "53b514c2af8a56cec127836eb3bf6aa25aaa4ef41bfb5b607515b6a5431d13c8",
- "size": 4165729,
- "notes": "점수 기준 상향 (평균 82점)",
- "uploaded": "2026-12-31 18:23"
+ "version": "v19.7",
+ "file": "TrinitySkin_v19.7_update.zip",
+ "sha256": "50a7a90ca15e5cd03e6b3ed7935f31224743f5e4aedfaf4ed0052cfdc71f312c",
+ "size": 4166357,
+ "notes": "모공 밝기 보정 · 최고 96점",
+ "uploaded": "2026-12-31 21:33"
 }
